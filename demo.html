@@ -4,13 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        h2 {
+            color: green;
+        }
+        button {
+            padding: 20px;
+            width: 200px;
+        }
+    </style>
 </head>
 <body>
-    <p>hello, world!</p>
-    <h1>welcome to my city</h1>
+    <h1>Hello, World!</h1>
+    <h2 id="welcome">Welcome to my city</h2>
+    <button id="submit">Exit</button>
+    <script>
+        var greet = document.getElementById("welcome");
+        var btn = document.getElementById("submit");
+        btn.addEventListener("click", handleClick);
+        function handleClick() {
+            flag=!flag
+            if(flag){
+                greet.innerText ="thanks for visiting";
+                greet.style.color = "red";
+                btn.innerText="Welcome"
+            }
+            else{
+                greet.innerText = "Welcome To my city";
+                greet.style.color = "green";
+                btn.innerText="Exit"
+            }
+        }
+    </script>
 </body>
 </html>
-
---> git add. -->this will stage your changes
---> git commit -m"Day 2 content is added --> this will save changes
---> git push origin main
